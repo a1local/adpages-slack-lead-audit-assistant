@@ -1,0 +1,44 @@
+{
+  "display_information": {
+    "name": "AdPages Lead Audit",
+    "description": "Check local-service lead follow-up readiness from Slack.",
+    "long_description": "AdPages Lead Audit helps marketing and sales teams review local-service leads before follow-up. It checks whether a lead has a contact path, landing-page URL, campaign attribution, consent signal, and enough context for a useful reply. The starter app is designed for a slash-command workflow and keeps production data handling explicit.",
+    "background_color": "#12355B"
+  },
+  "features": {
+    "app_home": {
+      "home_tab_enabled": false,
+      "messages_tab_enabled": true,
+      "messages_tab_read_only_enabled": false
+    },
+    "bot_user": {
+      "display_name": "AdPages Lead Audit",
+      "always_online": false
+    },
+    "slash_commands": [
+      {
+        "command": "/adpages-lead",
+        "description": "Check lead follow-up readiness.",
+        "usage_hint": "business=\"Example Plumbing\" url=https://example.com phone=\"08 9000 0000\" source=google",
+        "url": "https://example.com/slack/adpages-lead-audit",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "commands"
+      ]
+    }
+  },
+  "settings": {
+    "interactivity": {
+      "is_enabled": true,
+      "request_url": "https://example.com/slack/adpages-lead-audit/interactions"
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}

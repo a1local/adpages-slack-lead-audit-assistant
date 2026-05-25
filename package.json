@@ -1,0 +1,37 @@
+{
+  "name": "adpages-slack-lead-audit-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-only Slack app scaffold for generating lead audit slash-command and modal payloads.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "slack",
+    "slash-command",
+    "block-kit",
+    "lead-audit",
+    "local-marketing",
+    "adpages"
+  ],
+  "bin": {
+    "adpages-slack-lead-audit": "bin/adpages-slack-lead-audit.mjs"
+  },
+  "files": [
+    "README.md",
+    "PRIVACY.md",
+    "bin/*.mjs",
+    "config/*.json",
+    "examples/*.json",
+    "scripts/*.mjs",
+    "src/*.mjs"
+  ],
+  "scripts": {
+    "check": "node --check src/lead-audit.mjs && node --check bin/adpages-slack-lead-audit.mjs && node --check scripts/check.mjs && node --check scripts/smoke.mjs && node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "sample:message": "node bin/adpages-slack-lead-audit.mjs --input examples/sample-lead.json --format message",
+    "sample:modal": "node bin/adpages-slack-lead-audit.mjs --input examples/sample-lead.json --format modal"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

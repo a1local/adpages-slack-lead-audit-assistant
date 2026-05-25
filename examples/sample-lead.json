@@ -1,0 +1,14 @@
+{
+  "businessName": "Example Plumbing Co",
+  "contactName": "Sam Taylor",
+  "email": "sam@exampleplumbing.test",
+  "phone": "08 9000 0000",
+  "landingPageUrl": "https://example.com/emergency-plumber-perth",
+  "source": "google",
+  "campaign": "emergency_plumber_perth",
+  "suburb": "Perth",
+  "service": "Emergency plumbing",
+  "consent": "yes",
+  "notes": "Asked for a callback after 3pm and mentioned a leaking hot water system.",
+  "capturedAt": "2026-05-25T09:00:00+08:00"
+}
